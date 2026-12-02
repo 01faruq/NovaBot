@@ -1,0 +1,8 @@
+# I ignore .env so I never accidentally commit my GROQ_API_KEY to GitHub.
+.env
+
+# I ignore the uv virtual environment and local ChromaDB binary files because
+# anyone cloning the repo can rebuild both via `uv sync` and `ingest.py`.
+.venv/
+__pycache__/
+chroma_db/

@@ -1,0 +1,12 @@
+[project]
+name = "novabot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "openai>=3.62.2",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+]
